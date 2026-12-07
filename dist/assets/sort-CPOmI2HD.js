@@ -1,0 +1,1 @@
+function e(e,t,n=`asc`,r){let i=typeof e==`string`?new URL(e,`http://localhost`):e instanceof Request?new URL(e.url):e,a=i.searchParams.get(`sortBy`)||i.searchParams.get(`sort`),o=i.searchParams.get(`sortOrder`)||i.searchParams.get(`order`),s=t;a&&(!r||r.includes(a))&&(s=a);let c=o===`desc`?`desc`:o===`asc`?`asc`:n;return{sortBy:s,sortOrder:c,ascending:c===`asc`}}export{e as t};

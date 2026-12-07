@@ -1,0 +1,1 @@
+import{a as e}from"./components-BSUNWVjF.js";import"./logout-client-action-BDVGSFsM.js";var t=e(function(){return null});export{t as default};
