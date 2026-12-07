@@ -1,0 +1,1 @@
+import{a as e}from"./components-BSUNWVjF.js";import"./home-client-loader-DWSfui__.js";function t(){return[{title:`React Supa`},{name:`description`,content:`Welcome to React Supa`}]}var n=e(function(){return null});export{n as default,t as meta};

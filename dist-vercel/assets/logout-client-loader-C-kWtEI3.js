@@ -1,0 +1,1 @@
+import{E as e}from"./utils-AnPki2ba.js";async function t(){return e(`/dashboard`)}export{t as clientLoader};

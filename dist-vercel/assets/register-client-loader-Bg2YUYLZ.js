@@ -1,0 +1,1 @@
+import{E as e}from"./utils-AnPki2ba.js";import{t}from"./supabase.client-47EdySFZ.js";async function n({request:n}){let{supabase:r,headers:i}=t(n);try{let{data:{user:t}}=await r.auth.getUser();if(t)return e(`/dashboard`,{headers:i})}catch{}return null}export{n as clientLoader};
